@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="profile-card">
+            <div class="card-inner">
+                <!-- Card Front -->
+                <div class="card-front">
+                    <div class="profile-header">
+                        <div class="image-container">
+                            <img src="images/image.png" alt="Profile Picture" class="profile-img">
+                        </div>
+                        <div class="profile-info">
+                            <h1 class="name">Alvaro Danendra</h1>
+                            <p class="role">Siswa RPL</p>
+                        </div>
+                    </div>
+
+                    <p class="description">
+                        Saya adalah seorang siswa SMK Jurusan Rekayasa Perangkat Lunak yang
+                        bersemangat dalam belajar dan mengembangkan diri di bidang teknologi.
+                    </p>
+
+                    <button class="contact-btn" id="flipBtn">Sosial Media</button>
+                </div>
+
+                <!-- Card Back -->
+                <div class="card-back">
+                    <h2>Sosial Media</h2>
+                    <div class="social-links">
+                        <a href="https://github.com/alvaroow" class="social-btn btn-github" target="_blank"><i
+                                class="fab fa-github"></i> GitHub</a>
+                        <a href="https://www.instagram.com/alvarootng_/" class="social-btn btn-instagram"
+                            target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                    <button class="contact-btn back-flip-btn" id="backFlipBtn"
+                        style="margin-top: 20px; background: rgba(56, 189, 248, 0.41);">Kembali</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
